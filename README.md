@@ -47,6 +47,6 @@ Generated with `python benchmark.py https://YOUR-APP.onrender.com 5` (full answe
 
 | Model | Avg (s) | Min (s) | Max (s) | Failures |
 |---|---|---|---|---|
-| gemini | | | | |
-| groq | | | | |
-| nvidia | | | | |
+| gemini | 3.80 | 2.32 | 6.38 | 0/5 |
+| groq | 1.57 | 1.13 | 1.87 | 0/5 |
+| nvidia | 13.93 | 1.83 | 32.80 | 0/5 |
