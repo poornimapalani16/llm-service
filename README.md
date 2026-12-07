@@ -2,7 +2,7 @@
 
 FastAPI backend that sits in front of free LLM APIs. If one provider fails, it falls back to the next.
 
-**Live URL:** https://YOUR-APP.onrender.com  (first request after sleep takes ~1 min)
+**Live URL:** https://llm-service-chat-ui.vercel.app/  (first request after sleep takes ~1 min)
 
 ## Endpoints
 | Endpoint | What it does |
